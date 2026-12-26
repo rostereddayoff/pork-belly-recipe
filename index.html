@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chow's Pork Belly Recipe</title>
 <meta name="description" content="Pork belly with bubbly crackling, step by step with photos and videos.">
-<meta name="theme-color" content="#fbf7f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1613" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121110">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Chow's Pork Belly Recipe">
 <meta property="og:description" content="Pork belly with bubbly crackling, step by step with photos and videos.">
@@ -15,18 +14,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐷</text></svg>">
 <style>
-:root{color-scheme:light dark;--bg:#fbf7f1;--text:#2a211c;--muted:#6d5e54;--line:#e5dacd;--accent:#a63d1c;--on-accent:#fff;--note:#f3e9dc}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1613;--text:#f1e8df;--muted:#b9a899;--line:#3b312a;--accent:#f0906a;--on-accent:#1b1613;--note:#28201b}}
+:root{color-scheme:dark;--bg:#121110;--text:#f3ece4;--muted:#a99d92;--line:#4a2410;--accent:#ff7a29;--on-accent:#160b04;--note:#211c19}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+body{margin:0;background:radial-gradient(120% 26rem at 50% -8rem,#5a2106 0,transparent 70%) no-repeat var(--bg);color:var(--text);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
 main{max-width:42rem;margin:0 auto;padding:2rem max(1.125rem,env(safe-area-inset-right)) max(3rem,env(safe-area-inset-bottom)) max(1.125rem,env(safe-area-inset-left))}
-h1{font-size:clamp(2rem,8vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1.5rem;text-wrap:balance}
-h2{font-size:1.5rem;line-height:1.2;margin:2.75rem 0 1.25rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+h1{color:#ffb27a;font-weight:800;font-size:clamp(2rem,8vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1.5rem;text-wrap:balance}
+h2{color:#ff9a57;font-size:1.5rem;line-height:1.2;margin:2.75rem 0 1.25rem;padding-top:1.25rem;border-top:1px solid var(--line)}
 p{margin:0 0 1rem}
 ol{list-style:none;margin:0;padding:0}
 li{display:grid;grid-template-columns:2rem minmax(0,1fr);column-gap:.75rem;margin:0 0 1.5rem}
-li::before{content:attr(value);width:2rem;height:2rem;margin-top:-.15rem;border-radius:50%;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:.9375rem;display:grid;place-items:center}
+li::before{box-shadow:0 0 14px rgb(255 122 41/.55);content:attr(value);width:2rem;height:2rem;margin-top:-.15rem;border-radius:50%;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:.9375rem;display:grid;place-items:center}
 li>div>:last-child{margin-bottom:0}
 figure{margin:0 0 1rem}
 /* photos use the full column on phones instead of being squeezed beside the step number */
@@ -35,7 +33,7 @@ img{display:block;width:100%;height:auto;border-radius:.75rem;background:var(--n
 .small img{max-width:20rem}
 a{color:var(--accent);text-underline-offset:.15em}
 .btn{display:inline-flex;align-items:center;gap:.5rem;min-height:3rem;padding:.5rem 1.125rem;border:1.5px solid var(--accent);border-radius:999px;font-weight:600;text-decoration:none}
-.note{background:var(--note);border-radius:.75rem;padding:1rem 1.125rem;margin:0 0 1.5rem}
+.note{border-left:4px solid var(--accent);background:var(--note);border-radius:.75rem;padding:1rem 1.125rem;margin:0 0 1.5rem}
 dialog{--bar:3.25rem;width:min(100vw - 1.5rem,27rem,(100dvh - 1.5rem - var(--bar)) * 9 / 16);max-width:none;max-height:none;padding:0;border:0;border-radius:1rem;overflow:hidden;background:#000;color:#fff}
 dialog::backdrop{background:rgb(0 0 0/.8)}
 .bar{height:var(--bar);display:flex;align-items:center;gap:.5rem;padding-left:1rem;background:#1b1613}
@@ -48,7 +46,7 @@ dialog::backdrop{background:rgb(0 0 0/.8)}
 body:has(dialog[open]){overflow:hidden}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media (min-width:44rem){main{padding-top:3.5rem}li figure{margin-left:0}}
-@media print{h2,li::before{break-after:avoid}figure{break-inside:avoid}img{max-width:10cm}.note{border:1px solid #ccc}}
+@media print{:root{color-scheme:light;--bg:#fff;--text:#000;--accent:#a63d1c;--note:#fff;--line:#ccc}body{background:#fff}h1,h2{color:#000}h2,li::before{break-after:avoid}figure{break-inside:avoid}img{max-width:10cm}.note{border:1px solid #ccc}}
 </style>
 </head>
 <body>
@@ -139,5 +137,6 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   });
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1d92a67176f641a0b16e157376043684"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
